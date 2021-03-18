@@ -1,4 +1,3 @@
-# Database Setup
 Steve requires a MySQL or MariaDB database in order to store Discord guild information.  The following is a short guide on how to set MySQL up for Steve.
 
 ### Log in
