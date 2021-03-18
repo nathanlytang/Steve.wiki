@@ -1,0 +1,6 @@
+* [Home](https://github.com/nathanlytang/Steve/wiki/home)
+* [Usage](https://github.com/nathanlytang/Steve/wiki/commands)
+* [Self Host](https://github.com/nathanlytang/Steve/wiki/Getting-Started)
+  * [Getting Started](https://github.com/nathanlytang/Steve/wiki/Getting-Started)
+  * [Database Setup](https://github.com/nathanlytang/Steve/wiki/Database-Setup)
+  * [Additional Configuration](https://github.com/nathanlytang/Steve/wiki/Additional-Configuration)
