@@ -1,5 +1,5 @@
-<h1 align="center">Steve.</h1>
-<h3 align="center">A Minecraft Server Status Panel</h3>
+<h3 align="center">Steve.</h3>
+<h4 align="center">A Minecraft Server Status Panel</h4>
 
 ---
 
