@@ -1,5 +1,3 @@
-## Additional Configuration
-
 ### Background Process
 You can use systemd on Linux to run your bot as a system process.  This allows your bot to run in the background and autostart on boot.  To enable this, create a file called `steve.service` in `/etc/systemd/system` with the following contents:
 ```
