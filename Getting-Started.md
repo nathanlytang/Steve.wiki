@@ -1,5 +1,3 @@
-# Getting Started
-
 The following document is a tutorial on how to host the bot yourself.  Click [here](https://discord.com/oauth2/authorize?client_id=773117222380896276&permissions=18432&scope=bot) to invite the bot if you do not wish to self host.
 
 ## Dependencies
