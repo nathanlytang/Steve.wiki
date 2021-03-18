@@ -1,4 +1,3 @@
-# Commands
 Below are all the commands that can be executed by the bot.
 
 ## General Commands
