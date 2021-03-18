@@ -1,12 +1,5 @@
-<p align="center"><img width=100 src="assets/logo.png"></p>
 <h1 align="center">Steve.</h1>
 <h3 align="center">A Minecraft Server Status Panel</h3>
-<p align="center">
-    <a href="https://github.com/nathanlytang/Steve" alt="Version"><img src="https://img.shields.io/github/package-json/v/nathanlytang/Steve"/></a>
-    <a href="https://github.com/nathanlytang/Steve" alt="License"><img src="https://img.shields.io/github/license/nathanlytang/Steve"/></a>
-    <a href="https://github.com/nathanlytang/Steve" alt="Language"><img src="https://img.shields.io/github/languages/top/nathanlytang/Steve"/></a>   
-</p>
-<p align="center"><img src="assets/preview.png"></p>
 
 ---
 
